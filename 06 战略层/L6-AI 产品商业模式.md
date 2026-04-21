@@ -1,13 +1,13 @@
 ---
-title: AI 产品商业模式
+title: L6-AI 产品商业模式
 aliases:
   - AI Business Model
 layer: L6-商业战略
 tags:
   - status/seed
   - type/concept
-created: 2026-04-21
-updated: 2026-04-21
+created: 星期二, 四月 21日 2026, 6:43:27 晚上
+updated: 星期二, 四月 21日 2026, 10:44:53 晚上
 description: SaaS vs 定制、定价模型、Agent-as-a-Service
 relevance: AI分身画廊商业模式参考
 publish: "true"
