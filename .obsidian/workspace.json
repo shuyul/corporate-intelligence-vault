@@ -1,0 +1,215 @@
+{
+  "main": {
+    "id": "81cd2cb6b7a77ab6",
+    "type": "split",
+    "children": [
+      {
+        "id": "aa483a8243ce618f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0b0ab2e40091a4a2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01 基座层/L1-大模型与基础模型.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "L1-大模型与基础模型"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "7484ec5fbd57555a",
+    "type": "split",
+    "children": [
+      {
+        "id": "f24b9eefae08b977",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bd360f0deee0a808",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "文件列表"
+            }
+          },
+          {
+            "id": "e21bb1beee01cbea",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "搜索"
+            }
+          },
+          {
+            "id": "3a20c135530c4a64",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "书签"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "971dc80a9ac3f3bf",
+    "type": "split",
+    "children": [
+      {
+        "id": "1e32fc1bab422471",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "bf29e5e4e4a8030c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "01 基座层/L1-大模型与基础模型.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "L1-大模型与基础模型 的反向链接列表"
+            }
+          },
+          {
+            "id": "4c9b76a8b1bdbbde",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "01 基座层/L1-大模型与基础模型.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "L1-大模型与基础模型 的出链列表"
+            }
+          },
+          {
+            "id": "788ddfdb26f0d17a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "标签"
+            }
+          },
+          {
+            "id": "52ede2ff7305e82e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "添加笔记属性"
+            }
+          },
+          {
+            "id": "b1a5c3acd576d26b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "01 基座层/L1-大模型与基础模型.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "L1-大模型与基础模型 的大纲"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:打开快速切换": false,
+      "graph:查看关系图谱": false,
+      "canvas:新建白板": false,
+      "daily-notes:打开/创建今天的日记": false,
+      "templates:插入模板": false,
+      "command-palette:打开命令面板": false,
+      "bases:新建数据库": false
+    }
+  },
+  "active": "0b0ab2e40091a4a2",
+  "lastOpenFiles": [
+    "01 基座层/L1-云与基础设施.md",
+    "Vault 使用指南.md",
+    "00 HOME.md",
+    "Templates/案例模板.md",
+    "Templates/工具评测模板.md",
+    "06 战略层/L6-竞品与市场洞察.md",
+    "06 战略层/L6-变革管理.md",
+    "06 战略层/L6-企业 AI 战略规划.md",
+    "06 战略层/L6-ROI 与商业论证.md",
+    "06 战略层/L6-AI 治理与伦理.md",
+    "06 战略层/L6-AI 产品商业模式.md",
+    "05 行业层/L5-零售与电商.md",
+    "05 行业层/L5-金融.md",
+    "05 行业层/L5-教育.md",
+    "05 行业层/L5-医疗健康.md",
+    "05 行业层/L5-制造.md",
+    "05 行业层/L5-专业服务.md",
+    "04 应用层/L4-知识库与文档助手.md",
+    "04 应用层/L4-智能客服与销售.md",
+    "04 应用层/L4-数据分析与 BI.md",
+    "04 应用层/L4-内容创作与营销.md",
+    "04 应用层/L4-业务流程自动化.md",
+    "04 应用层/L4-AI 分身与数字员工.md",
+    "03 能力层/L3-知识管理与推理.md",
+    "03 能力层/L3-对话与交互设计.md",
+    "03 能力层/L3-多模态 AI.md"
+  ]
+}
